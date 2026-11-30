@@ -12,7 +12,7 @@ Licensed under the Apache License, Version 2.0:
 <https://www.apache.org/licenses/LICENSE-2.0>
 
 **The licence text itself is not in this file.** Apache-2.0 ships as its own
-`LICENSE` file, and MozaikLabs places it in the public repository. Until it is
+`LICENSE` file, and Tune Audio places it in the public repository. Until it is
 there, this section states the decision and grants nothing: do not read it as a
 licence.
 

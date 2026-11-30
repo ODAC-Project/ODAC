@@ -4,7 +4,7 @@ An open, community-maintained registry of what **digital-to-analogue converters
 and network players** actually do with the signal: what each one accepts, what it
 does inside, and a cited source for every field.
 
-Started at [MozAIk Labs](https://mozaiklabs.fr), who maintain the repository
+Started at [Tune Audio](https://tune.audio), who maintain the repository
 and the mirror. The project lives under its own name because the data is about
 everybody's hardware and should belong to everybody who uses it — see
 [Who runs this](#who-runs-this) below. Built in the spirit of
@@ -102,12 +102,12 @@ contribution form records your agreement, and a direct pull request carries a
 
 ## Who runs this
 
-**MozAIk Labs started ODAC and keeps it running.** They set up the repository,
+**Tune Audio started ODAC and keeps it running.** They set up the repository,
 defined the file format, wrote the tooling and the CI, seeded the first records
 from their own catalogue, and they host the mirror that serves the built
 database so that nobody has to hammer GitHub.
 
-**Why they bother.** MozAIk Labs make Tune, a music server that has to choose a
+**Why they bother.** Tune Audio make Tune, a music server that has to choose a
 playback setting for your converter. It cannot do
 that well without knowing things no driver reports. They could have kept that
 knowledge private; a catalogue of 386 devices kept private is worth
@@ -117,7 +117,7 @@ people actually own.
 **What they do not intend.** They do not intend to decide what this database
 becomes. The data is under a licence that lets anyone use it, including
 competitors, and the format is plain files in git precisely so that nobody
-depends on MozAIk Labs' goodwill to keep using it. If this project outgrows
+depends on Tune Audio's goodwill to keep using it. If this project outgrows
 them, that is a success and not a problem.
 
 **Manufacturers are welcome, and have the most to gain.** Most of what is
