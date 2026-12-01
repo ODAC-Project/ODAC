@@ -306,6 +306,29 @@ def record_under_a_refused_brand(root):
               indent=2, ensure_ascii=False)
 
 
+def a_symbolic_link_out_of_the_tree(root):
+    # A LINK IS A FILE SOMEWHERE ELSE, READ AS IF IT WERE HERE. This is the
+    # shape that costs: a proposal adds one line, the file it points at parses
+    # as JSON, and `build.py` copies its content into the published artefact.
+    # The diff shows a link; the secret only appears on the machine that builds.
+    secret = os.path.join(os.path.dirname(root), "zz-pretend-credentials.json")
+    json.dump({"token": "fixture of the mutant suite, not a secret"},
+              open(secret, "w", encoding="utf-8"))
+    d = os.path.join(root, "brands")
+    os.symlink(secret, os.path.join(d, "zz-linked-out.json"))
+
+
+def a_symbolic_link_that_stays_inside(root):
+    # AND ONE THAT ESCAPES NOTHING, because the rule is "no link at all" and not
+    # "no link that leaves the tree". This mutant is what pins that decision: a
+    # containment-only guard would let it live. An internal link is still wrong
+    # - it makes one record answer to two paths, so a reviewer who corrects one
+    # copy has not corrected the other - and nothing here has ever needed one.
+    d = os.path.join(root, "brands")
+    target = sorted(f for f in os.listdir(d) if f.endswith(".json"))[0]
+    os.symlink(os.path.join(d, target), os.path.join(d, "zz-linked-inside.json"))
+
+
 MUTANTS = [
     ("a field nobody registered", unregistered_field, "not in schemas/fields.json"),
     ("a registry count that drifted", count_drifts, "used_on_records"),
@@ -337,13 +360,22 @@ MUTANTS = [
     ("an interface that does not exist", unknown_interface, "is not in database/interfaces"),
     ("a claim that asserts nothing", empty_claim, "asserts nothing"),
     ("a file that is not JSON", broken_json, "not valid JSON"),
+    ("a link pointing out of the tree", a_symbolic_link_out_of_the_tree,
+     "symbolic link"),
+    ("a link that stays inside the tree", a_symbolic_link_that_stays_inside,
+     "symbolic link"),
 ]
 
 bad = 0
 for label, mutate, expect in MUTANTS:
     tmp = tempfile.mkdtemp()
     root = os.path.join(tmp, "database")
-    shutil.copytree(DB, root)
+    # `symlinks=True` OR THE HARNESS TESTS A TREE THAT CANNOT EXIST. Without
+    # it, copytree DEREFERENCES a link: the copy holds a real file with the
+    # target's content, so a link in the source would be invisible here while
+    # being exactly what the verifier must refuse. The bench has to carry the
+    # shape it is meant to catch.
+    shutil.copytree(DB, root, symlinks=True)
     mutate(root)
     r = subprocess.run([sys.executable, os.path.join(HERE, "verifier.py"), root],
                        capture_output=True, text=True)

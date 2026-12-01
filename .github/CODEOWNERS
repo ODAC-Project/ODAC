@@ -1,0 +1,31 @@
+# Who must review what, by path.
+#
+# WHAT THIS FILE DOES AND DOES NOT DO. On its own it only ADDS the named
+# accounts as reviewers on a pull request that touches these paths. It becomes
+# a rule the moment branch protection on `main` turns on "Require review from
+# Code Owners" - until then it is a notification, not a gate. It is written now
+# so that the rule has something to point at when that is switched on.
+#
+# WHY THESE PATHS AND NOT THE DATA. A record is reviewed on its source, and any
+# maintainer can judge that. The paths below are different in kind: they decide
+# what the checks accept, what is published, and what runs with the repository's
+# token. A change here is a change to the floor everything else stands on, and a
+# mistake in it is not visible in the diff of the record that exploits it.
+
+# The build and its guards. A change here changes what the catalogue accepts.
+/tools/                 @renesenses @aleceiffel-stack
+
+# What runs in CI, with the repository's token.
+/.github/               @renesenses @aleceiffel-stack
+
+# The field registry: a claim can only use a field declared here.
+/schemas/               @renesenses @aleceiffel-stack
+
+# The published artefact. It is generated, never hand-edited; a diff that is
+# not the output of tools/build.py is the thing to catch.
+/dist/                  @renesenses @aleceiffel-stack
+
+# The licence, and the register of makers who refuse. Both carry commitments
+# made to people outside this project.
+/LICENSE.md             @renesenses @aleceiffel-stack
+/database/vocabulary/sources-and-redistribution.json  @renesenses @aleceiffel-stack

@@ -19,6 +19,37 @@ ROOT = os.path.join(HERE, "..")
 DB = os.path.join(ROOT, "database")
 DIST = os.path.join(ROOT, "dist")
 
+# REFUSED HERE TOO, AND ON PURPOSE A SECOND TIME. `tools/verifier.py` carries
+# the same check and explains it at length; this one exists because THIS is the
+# tool that writes. CI runs the verifier first, so in CI this is redundant - but
+# a maintainer regenerating `dist/` after a merge runs `build.py` alone, on a
+# tree that holds whatever the last branch brought in, and that is exactly the
+# path on which a linked file would be copied into the published artefact. A
+# guard placed only on the road nobody takes in the dangerous case is decoration.
+#
+# It is deliberately NOT shared code: `tools/` holds three standalone scripts
+# with no package, and a shared module would be a bigger change than the guard.
+# If a third copy is ever needed, that is the moment to make the module.
+def _refuse_links(tree):
+    real = os.path.realpath(tree)
+    bad = []
+    for root, dirs, files in os.walk(tree):
+        for name in sorted(dirs) + sorted(files):
+            p = os.path.join(root, name)
+            if os.path.islink(p):
+                bad.append("%s: symbolic link" % os.path.relpath(p, tree))
+            elif not (os.path.realpath(p) + os.sep).startswith(real + os.sep):
+                bad.append("%s: resolves outside the tree" % os.path.relpath(p, tree))
+    if bad:
+        for b in bad:
+            print("ERROR      :", b, file=sys.stderr)
+        print("Nothing was built. A link is read as if it were here, so it can "
+              "carry a file from outside into dist/.", file=sys.stderr)
+        sys.exit(1)
+
+
+_refuse_links(DB)
+
 # A measurement outranks a datasheet outranks a forum post. Not a law of nature:
 # a starting point, to calibrate once real disagreements exist. Today there are none.
 WEIGHT = {"measurement": 90, "datasheet": 70, "maker_reply": 70, "manual": 65,
