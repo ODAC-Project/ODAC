@@ -58,7 +58,7 @@ newest minute.
 ## Ask for it compressed
 
 ```
-6 252 721 bytes raw   →   364 280 bytes gzipped   (94% off)
+6 259 799 bytes raw   →   365 124 bytes gzipped   (94% off)
 ```
 
 Those figures move with every build and are checked by `tools/build.py`, which
