@@ -29,6 +29,43 @@ IDENTITY_KEYS = {"id", "kind", "brand", "model", "aliases", "usb", "superseded_b
 ALIAS_RELATIONS = {"spelling", "edition", "neighbour"}
 KINDS = {"dac", "network_player"}
 
+# A SYMBOLIC LINK IN THE TREE IS A FILE SOMEWHERE ELSE, READ AS IF IT WERE HERE.
+# Measured 2026-12-01: none of the three tools looked. `os.walk` does not
+# DESCEND into a linked directory, which is why this never showed up as a loop
+# or a duplicate - it just lists it, and then `open()` follows the link like any
+# other path. So the tree looked clean while the content came from outside it.
+#
+# WHAT THAT COSTS, concretely, on a public registry that takes contributions
+# from strangers: a proposal adds `database/devices/x/y/identity.json` as a link
+# to a credentials JSON on the maintainer's machine. The file parses - it is
+# valid JSON - the verifier accepts it, and `build.py` copies its content into
+# `dist/`, which is committed and published. Nothing in the review shows it:
+# the diff holds a one-line link, and the secret only appears on the machine
+# that runs the build. The person who leaks the file is the one checking it.
+#
+# THE RULE IS THE SIMPLE ONE, not a containment test: NO LINK AT ALL under the
+# data tree. A link pointing inside the tree is no safer to allow - it makes one
+# record answer to two paths, so a reviewer who fixes one copy has not fixed the
+# other - and the database has never needed one. The second pass stays as a
+# belt: a path that resolves outside the tree it was found in is refused even if
+# no component of it is a link (a bind mount, a junction).
+#
+# ANCHORED ON `DB`, NOT ON THE REPOSITORY: `tools/mutants.py` runs this verifier
+# against a throwaway copy in /tmp, so the repository root is the wrong fence.
+# What must hold is that the data tree reads only itself.
+_db_real = os.path.realpath(DB)
+for _root, _dirs, _files in os.walk(DB):
+    for _name in sorted(_dirs) + sorted(_files):
+        _p = os.path.join(_root, _name)
+        _rel = os.path.relpath(_p, DB)
+        if os.path.islink(_p):
+            errors.append("%s: symbolic link. The tree must hold its own files: "
+                          "a link is read as if it were here, so it can carry a "
+                          "file from outside into the published artefact" % _rel)
+        elif not (os.path.realpath(_p) + os.sep).startswith(_db_real + os.sep):
+            errors.append("%s: resolves outside the database tree (%s). Refused "
+                          "for the same reason as a link" % (_rel, os.path.realpath(_p)))
+
 # A QUOTE FIELD IS NOT A BLOCK OF SOMEONE ELSE'S TEXT. It is a curator's account
 # of a page, with fragments of the maker's own words set inside guillemets, and
 # ONLY THOSE FRAGMENTS ARE SOMEONE ELSE'S. Measured 2026-11-25 over the 370
