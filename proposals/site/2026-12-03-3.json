@@ -1,0 +1,10 @@
+{
+    "_about": "A proposal sent from odac.tune.audio. Not a record: a curator turns it into a claim under database/ and deletes this file.",
+    "proposal": 3,
+    "kind": "new_device",
+    "device_name": "TEST ODAC-BOT - ne pas traiter",
+    "message": "Essai de bout en bout du robot de propositions, 3 decembre 2026. Cette proposition ne decrit aucun appareil reel : elle sert a verifier qu'une pull request s'ouvre bien sur ODAC-Project/ODAC. A fermer sans fusionner.",
+    "submitted_by": "anonymous",
+    "submitted_on": "2026-12-03",
+    "licence": "CC-BY-SA-4.0 for the facts, accepted on the form on 2026-12-03; quoted source text stays with its authors."
+}
