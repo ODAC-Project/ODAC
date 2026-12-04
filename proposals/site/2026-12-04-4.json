@@ -1,0 +1,13 @@
+{
+    "_about": "A proposal sent from odac.tune.audio. Not a record: a curator turns it into a claim under database/ and deletes this file.",
+    "proposal": 4,
+    "kind": "new_device",
+    "device_name": "HIFI ROSE RD160",
+    "source": {
+        "url": "https://hifirose.com/support/download"
+    },
+    "message": "Points clés et architecture\n\n• Double conversion AKM : intègre des puces AK4191EQ et AK4499EXEQ (1 paire par canal) dans une architecture double mono / symétrique.\n• Alimentation et isolation : trois alimentations linéaires séparées (une numérique et deux pour les canaux analogiques gauche et droit), associée à l'architecture ROSE CIM (isolation physique des étages) et au filtre ROSE NRA.\n• Horloge et synchronisation : horloge interne OCXO de haute précision et entrées pour horloge externe 10 MHz (BNC 75 Ω et SMA 50 Ω).\n• Connectique numérique : USB fibre optique (SFP), USB-B 2.0, I2S (HDMI), coaxial (RCA et BNC), optique (Toslink) et AES/EBU — compatible jusqu'en PCM 32 bits / 768 kHz et DSD512.\n• Sorties analogiques & préampli : sorties symétriques XLR et asymétriques RCA, avec niveau de sortie variable (1 V à 9 V) permettant de l'utiliser directement comme préamplificateur.\n• Design et affichage : châssis en aluminium et acier d'environ 10 kg (finitions noir ou silver) avec écrans AMOLED dissimulés (affichage des données, courbes, forme d'onde ou extinction).",
+    "submitted_by": "anonymous",
+    "submitted_on": "2026-12-04",
+    "licence": "CC-BY-SA-4.0 for the facts, accepted on the form on 2026-12-04; quoted source text stays with its authors."
+}
