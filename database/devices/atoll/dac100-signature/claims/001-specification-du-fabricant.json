@@ -1,0 +1,28 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/converters/dac100-signature/",
+    "title": "Atoll Electronique, own product page for the DAC100 Signature",
+    "quote": "Atoll's own page for the DAC100 Signature, read 2026-12-21 with a plain fetcher (HTTP 200). The converter is named twice, in the features list and in the technical data: « D/A converter: BURR-BROWN PCM1796 ». THE ONLY RATE ON THE PAGE is attached to the USB input: « Asynchronous USB-B input can convert PCM up to 192 kHz and DSD64 and 128 (XMOS) », and the USB stage is said to run « USB interface with a specific program designed for ATOLL ». Under « Connectivity » the inputs are « 3 Optical inputs », « 3 Coaxial inputs », « 1 USB input (Type B) », with no figure against any of them; outputs are « 1 Stereo RCA output » and « 1 Optical digital output and 1 coaxial digital output ». The converter can attenuate: « Volume attenuation by the converter (from the remote control only) ». No bit depth appears anywhere on the page, and nothing is said about how DSD arrives.",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "ti_burr_brown",
+    "chip": "« D/A converter: BURR-BROWN PCM1796 », stated identically in the features list and in the technical data. One part, no dual-mono claim.",
+    "pcm_max_hz": 192000,
+    "dsd_max": "DSD128",
+    "_pourquoi_le_plafond_de_l_appareil_est_celui_de_l_USB": "192 kHz and DSD128 are stated for the USB-B input and for nothing else on this page. They are written at device level too because they are the highest figures the maker states for this device, and the three optical and three coaxial inputs carry no figure that could be higher.",
+    "_aucune_profondeur_annoncee": "No bit depth anywhere on the page, for the converter or for an input. The PCM1796 is a 24-bit part, which is exactly the inference this catalogue refuses: `bits` is left absent rather than filled from the part number."
+  },
+  "inputs": {
+    "usb": {
+      "pcm_max_hz": 192000,
+      "dsd_max": "DSD128"
+    }
+  },
+  "_pas_de_bloc_pour_les_six_entrees_SPDIF": "« 3 Optical inputs » and « 3 Coaxial inputs » are listed under Connectivity with no rate, no depth and no DSD statement. Nothing is written for them: spreading the USB figure onto an optical socket is the Berkeley mistake, and on this maker's bigger converters the S/PDIF ceiling is explicitly lower than the USB one (192 kHz against 768 kHz on the DAC200 Signature and the DAC300), so the inference would have been wrong in the direction that matters.",
+  "_ni_natif_ni_DoP": "« DSD64 and 128 » names a ceiling and not a transport. `native_dsd` and `dop` stay absent, which keeps this record below level 2."
+}

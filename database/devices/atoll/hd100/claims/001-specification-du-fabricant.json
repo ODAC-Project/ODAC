@@ -1,0 +1,36 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/mini-line/hd100-hd120/",
+    "title": "Atoll Electronique, own product page for the HD100 and HD120",
+    "quote": "Atoll's own page covers the HD100 and the HD120 together, read 2026-12-21, headed « Headphone amplifier / preamplifier / DAC ». The converter, named once for both: « BURR-BROWN PCM5102 converter: – Dynamic: 112 dB. – Signal/Noise ratio: 112 dB. ». The connectivity is given PER MODEL, under a « HD100 » heading and a « HD120 » heading, and the two lists are identical except for one line. Both carry « 2 Line inputs (RCA). », « 1 Coaxial input (24 bits/192 kHz). », « 1 Optical input (24 bits/192 kHz). », « 1 USB-B input (24 bits/192 kHz). », « 1 Preamplifier output (RCA). » and a 12 V trigger output; the HD120 adds « 1 Bluetooth® input (direct i2S link). ». The technical data counts them: « Number of inputs : 2 analogues, 3 digital, 1 Bluetooth® (HD120) ». Volume is a potentiometer: « Analogue volume control (ALPS potentiometer). ». Headphone output impedance « 1Ω » on two sockets, rated power « 1,4 W/32Ω ». The USB stage needs the maker's XMOS driver on Windows, which the page offers as « XMOS-Stereo-USB-Audio-Class2-Driver-30BB_v4.13.0.exe ».",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "ti_burr_brown",
+    "chip": "« BURR-BROWN PCM5102 converter », named once on a page that covers both models and attributed to neither separately - the only converter named, with one dynamic figure for both.",
+    "pcm_max_hz": 192000,
+    "_aucune_profondeur_de_convertisseur": "24 bits is stated against each digital INPUT and never against the converter, so it is written in the inputs blocks and `bits` is left absent."
+  },
+  "inputs": {
+    "spdif_coax": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    },
+    "spdif_optical": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    },
+    "usb": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    }
+  },
+  "_une_page_pour_deux_appareils_et_deux_fiches": "The page is shared, and it is NOT a single device with two spellings: the maker gives a separate connectivity list per model and they differ by a socket, so each gets its own record. `source_names_subject` is true for both because the page names each model over its own list.",
+  "_ni_natif_ni_DoP_ni_DSD_du_tout": "The page says nothing about DSD on any input - not a ceiling, not a transport. `dsd_max` is left ABSENT rather than written as « unknown »: nobody asked the maker, which is the honest absent described in vocabulary/dsd-max-has-no-word-for-none.json, not the settled-and-unnameable case that file is about.",
+  "_une_sortie_casque_sans_champ": "The whole point of the device - two headphone sockets, « Headphone output impedance (X2) : 1Ω », « Rated power : 1,4 W/32Ω » - and this schema has no field for a headphone output. Recorded in prose.",
+  "_pas_de_Bluetooth": "The HD100's list carries no Bluetooth line, and the technical data confirms it by scoping the count: « 1 Bluetooth® (HD120) »."
+}

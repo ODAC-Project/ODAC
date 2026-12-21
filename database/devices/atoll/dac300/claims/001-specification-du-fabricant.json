@@ -1,0 +1,35 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/converters/dac300/",
+    "title": "Atoll Electronique, own product page for the DAC300",
+    "quote": "Atoll's own page for the DAC300, read 2026-12-21. The converter: « SABRE ES9038PRO converter (32 bits/768 kHz) », with « SABRE ES9311EQ power supply with very low noise (<1 μVrms) »; the technical data repeats « Converter: ES9038PRO ». Ceilings are stated per input, under « Types of files read »: « S/PDIF inputs can support PCM up to 192 kHz. » and « USB-B can convert PCM up to 768 kHz and DSD64, DSD128, DSD256, and DSD512. », with the maker's caveat « (This performance may vary depending on the software or operating system of the USB source. ». The features list repeats it: « Asynchronous USB-B input can convert PCM up to 768 kHz and DSD64, 128, 256 and 512 (XMOS USB interface with a specific program designed for ATOLL). » Inputs: « 3 Coaxial. », « 3 Toslink optics. », « 1 AES/EBU. », « 1 Bluetooth®. », « 1 USB-B. ». Analogue outputs: « 1 Stereo unbalanced RCA. », « 1 Balanced stereo XLR. », « 1 Headphone jack Ø 3.5 mm. ». Volume is in the converter and can be bypassed: « Volume management by disengageable converter (BY-PASS ON or OFF). » The page is the flagship of the range by the maker's own words and carries a 2019 magazine review.",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "ess_sabre",
+    "chip": "« SABRE ES9038PRO converter (32 bits/768 kHz) » in the features list, « Converter: ES9038PRO » in the technical data. One part; the ES9311EQ beside it is a power-supply part.",
+    "bits": 32,
+    "pcm_max_hz": 768000,
+    "dsd_max": "DSD512",
+    "_d_ou_viennent_les_32_bits": "From the maker's parenthesis on the chip row, « (32 bits/768 kHz) ». No input row on this page carries a depth."
+  },
+  "inputs": {
+    "usb": {
+      "pcm_max_hz": 768000,
+      "dsd_max": "DSD512"
+    },
+    "spdif_coax": {
+      "pcm_max_hz": 192000
+    },
+    "spdif_optical": {
+      "pcm_max_hz": 192000
+    }
+  },
+  "_l_AES_EBU_n_est_pas_du_SPDIF_ici": "Same reading as on the DAC200 Signature: the rating sentence says « S/PDIF inputs » and the maker lists « 1 AES/EBU. » separately, so no block is written for aes-ebu.",
+  "_ni_natif_ni_DoP": "A DSD ceiling and no word on the transport. `native_dsd` and `dop` absent; the record does not reach level 2.",
+  "_la_page_contredit_son_propre_intitule_de_sorties": "Worth recording because a reader will hit it: the Outputs block reads « 2 Digital Outputs / 1 Coaxial and 1 optical. » and then « 3 Digital Outputs / 1 Stereo unbalanced RCA. / 1 Balanced stereo XLR. / 1 Headphone jack Ø 3.5 mm. » The second heading should say analogue - an RCA pair, an XLR pair and a headphone jack are not digital outputs. The maker's own typo, no fact taken from it."
+}

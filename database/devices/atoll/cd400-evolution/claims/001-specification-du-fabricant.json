@@ -1,0 +1,37 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/line-400/cd400-evolution/",
+    "title": "Atoll Electronique, own product page for the CD400 Evolution",
+    "quote": "Atoll's own page for the CD400 Evolution, read 2026-12-21. The maker's own claim for it: « Thanks to its digital inputs and internal conversion stages, this player also serves as a high-end converter. » Conversion is doubled: « – One PCM1792A converter per channel. » in the features and « Two converters : PCM1792A » in the technical data, with « Dynamic : 132 dB » and « Signal-to-noise ratio : 132 dB ». A « Digital inputs » block rates them: « 1 Coaxial input (S/PDIF – 24 bits/192 kHz). », « 1 Optical input (S/PDIF – 24 bits/192 kHz). », « 1 Asynchronous USB-B input: PCM stream from 16 to 32 bits up to 192 kHz asynchronously (USB interface: XMOS with a program specifically developed for ATOLL). » Connectivity lists those three under « Inputs » - « 1 Optical input. », « 1 Coaxial input. », « 1 USB input. » - not under an optional heading, and the outputs include « 1 Stereo XLR output. », « 1 Stereo RCA output. », « 1 AES/EBU output. ». The transport is the maker's own: « New top-loading mechanics developed by ATOLL, suspension mounting, solid aluminum platter. »",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "ti_burr_brown",
+    "chip": "Two parts, one per channel: « – One PCM1792A converter per channel. » in the features list, « Two converters : PCM1792A » in the technical data. Dual mono, stated twice.",
+    "bits": 32,
+    "pcm_max_hz": 192000,
+    "_d_ou_viennent_les_32_bits": "From the USB input row, « PCM stream from 16 to 32 bits up to 192 kHz », which is the only depth above 24 that this maker states anywhere for this player. It is written at device level as the widest word the device is said to take, and per input where the maker put it; the S/PDIF rows say 24.",
+    "_pas_de_DSD": "No DSD statement of any kind on the page. `dsd_max` absent."
+  },
+  "inputs": {
+    "spdif_coax": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    },
+    "spdif_optical": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    },
+    "usb": {
+      "pcm_max_hz": 192000,
+      "bits": 32
+    }
+  },
+  "_pourquoi_les_entrees_sont_ecrites_ici_et_pas_sur_les_Evolution": "On this page the three digital inputs are listed under « Inputs » in the Connectivity block and the intro calls the player a converter because of them. On the CD50, CD80, CD100 and CD200 Evolution pages the same sockets sit under « Optional Digital Board ». Standard here, optional there, so inputs are written here only.",
+  "_une_phrase_de_gabarit_qui_dit_le_contraire": "The driver paragraph below the input block reads « Using the USB input on the optional DAC board requires downloading a specific driver », and the same sentence appears verbatim on pages whose board really is optional. Taken as boilerplate about the driver, not as a statement that this player's inputs are an option: the Connectivity block and the intro both say otherwise, twice.",
+  "_ni_natif_ni_DoP": "No DSD at all, so nothing to say about its transport either."
+}

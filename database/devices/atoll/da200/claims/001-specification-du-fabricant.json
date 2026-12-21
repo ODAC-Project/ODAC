@@ -1,0 +1,38 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/options/option-boards/",
+    "title": "Atoll Electronique, own page for its option boards",
+    "quote": "Atoll's own option-boards page, read 2026-12-21, section « Signature series digital boards for IN & PR ». It introduces them as « Two electronic boards with digital inputs are available on the Signature & Evolution series integrated and preamps », and says of fitting them: « Even if these boards can be installed by the user at any time, it is preferable to install them at the time of purchase by your authorized dealer. » For the DA200: « Available for models IN50 Sig, IN80 Sig, IN100 Sig, IN200 Sig, IN200 EVO, IN300 EVO, IN400 EVO, PR200 Sig, PR300 Sig, PR300 EVO, PR400 Sig. », « AKM-AK4493SEQ audio converter: – Dynamic: 120 dB. – Signal-to-noise ratio: 120 dB. », « 2 Coaxial inputs (24 bits/192 kHz). », « 2 Optical inputs (24 bits/192 kHz). », « 1 Bluetooth® receiver. », « 1 Asynchronous USB-B input. (XMOS USB interface with a specific program designed for ATOLL). » and, under it, the two lines that make this the most precisely specified input in the whole harvest: « – DSD64, DSD128 and DSD256. » and « – PCM: 16-32 bits (44.1 kHz, 48 kHz, 88.2 kHz, 96 kHz, 176.4 kHz, 192 kHz, 352.8 kHz, 384 kHz). ». Captioned « OPTIONAL DAC BOARD », with its own manual and the maker's XMOS Windows driver.",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "akm",
+    "chip": "« AKM-AK4493SEQ audio converter », the same part as the DA100, here behind an XMOS USB receiver as well as the S/PDIF inputs.",
+    "bits": 32,
+    "pcm_max_hz": 384000,
+    "dsd_max": "DSD256",
+    "_d_ou_viennent_les_32_bits_et_les_384_kHz": "From the USB row's own line, « PCM: 16-32 bits » with eight rates listed and 384 kHz the highest. The S/PDIF rows say 24 bits/192 kHz, which is written per input. This is the only Atoll page that enumerates accepted rates rather than giving a ceiling."
+  },
+  "inputs": {
+    "spdif_coax": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    },
+    "spdif_optical": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    },
+    "usb": {
+      "pcm_max_hz": 384000,
+      "bits": 32,
+      "dsd_max": "DSD256"
+    }
+  },
+  "_ni_natif_ni_DoP_ici_non_plus": "« DSD64, DSD128 and DSD256 » is a ceiling on the USB input and says nothing about whether the stream arrives native or wrapped in DoP. Absent, like everywhere else in this brand.",
+  "_le_Bluetooth_sans_rien": "« 1 Bluetooth® receiver. » with no codec, no version, no rate. No input block.",
+  "_huit_cadences_et_un_seul_plafond": "The maker lists the eight rates it accepts rather than a ceiling, so the ladder is known to have no hole in it up to 384 kHz - which `inputs.pcm_max_hz` cannot express. Recorded here because the enumeration is better evidence than the ceiling it was reduced to."
+}

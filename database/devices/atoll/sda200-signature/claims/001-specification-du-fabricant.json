@@ -1,0 +1,35 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/sda-all-in-one/sda200-signature/",
+    "title": "Atoll Electronique, own product page for the SDA200 Signature",
+    "quote": "Atoll's own page for the SDA200 Signature, read 2026-12-21, headed « Network player / DAC / Amplifier »; the maker writes that it « incorporates a high-performance converter and the amplifier section found in the IN200 ». The converter: « BURR-BROWN PCM1792A converter: – Dynamic: 129 dB. – Signal/Noise ratio: 129 dB. », and the technical data row « D/A converter: BURR-BROWN PCM1792A 24-bit/192 kHz ». Resolutions: « Accepted resolutions: PCM up to 24 bits/192 kHz and DSD64 and DSD128. ». THIS PAGE RATES ITS DIGITAL SOCKETS, which the ST and MS pages do not: « 2 Analogue inputs – 2 coaxial S/PDIF (PCM1792 24 bits/192 kHz). » and « 2 Toslink optical S/PDIF inputs (24 bits/192 kHz PCM). », plus « 2 USB-A inputs (1 front and 1 rear). », « 1 RJ45 network socket. », « 1 Bluetooth® receiver (antenna). ». Outputs: « Speakers. », « 1 Pre-out output. », « 1 Coaxial S/PDIF output. », « 1 Toslink optical S/PDIF output. », « 1 Headphone output on the front panel (Ø 6,35 mm – 1/4″). ». Power: « 2×120Wrms / 8Ω ». Volume: « Analogue volume management (switched resistors) that can be bypassed. » The network side, stated identically across this maker's five network players: « Playback of audio files present on the network (DLNA and UPnP compatible) », wired RJ45 or Wi-Fi; « AirPlay 2 is available on ATOLL network players: MS120, ST200 Sig, ST300 Sig, SDA200 Sig and SDA300 Sig »; the « Connect system » for « Spotify, Tidal, and Qobuz »; direct access from the ATOLL Signature 2 app to « Qobuz, Tidal, Deezer, Amazon Music, and HighResAudio »; internet radio through « The Airable system »; and « compatible with JPlay, Roon and Audirvāna audio playback software ». Files played: « MQA, DSF, LPCM, FLAC, ALAC, AIFF, WMA, OGG, WAV, AAC, MP3. »",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "ti_burr_brown",
+    "chip": "« BURR-BROWN PCM1792A converter », repeated in the technical data as « D/A converter: BURR-BROWN PCM1792A 24-bit/192 kHz ». The coaxial input row names the same part, « (PCM1792 24 bits/192 kHz) », without the A suffix.",
+    "bits": 24,
+    "pcm_max_hz": 192000,
+    "dsd_max": "DSD128"
+  },
+  "inputs": {
+    "spdif_coax": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    },
+    "spdif_optical": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    }
+  },
+  "_pourquoi_cette_fiche_a_des_entrees_la_ou_les_ST_n_en_ont_pas": "The SDA pages attach the figure to the socket - « 2 coaxial S/PDIF (PCM1792 24 bits/192 kHz) », « 2 Toslink optical S/PDIF inputs (24 bits/192 kHz PCM) » - while the ST200, ST300 and MS120 pages list the same sockets with nothing against them and state the resolution only as what the player accepts. Same maker, same range, two different degrees of precision, so two different records: the figure is written per input only where the maker put it per input.",
+  "_une_ligne_d_entree_mal_intitulee": "The first input line reads « 2 Analogue inputs – 2 coaxial S/PDIF (PCM1792 24 bits/192 kHz). », which runs two different things together: two analogue line inputs and two coaxial S/PDIF inputs. The 24 bits/192 kHz figure belongs to the coaxial pair, which is how the optical line beside it is worded. The maker's own layout; no fact taken from the analogue half.",
+  "_le_reseau_et_ce_que_le_schema_ne_sait_pas_porter": "The page names UPnP/DLNA, AirPlay 2, the Spotify/Tidal/Qobuz « Connect » systems, Airable radio, MQA among the files played, and compatibility with Roon, JPlay and Audirvāna. ONLY ONE OF THOSE HAS A PLACE IN THIS SCHEMA - net_dlna and net_airplay are interfaces - and no rate is stated for either, so no input block is written for them. There is no interface for Roon, none for the « Connect » systems, and no field anywhere for MQA. AND « compatible with Roon » IS NOT « Roon Ready »: the certification decides whether a core streams to the device directly or reaches it over AirPlay, and this sentence does not say which. Nothing is asserted.",
+  "_les_USB_A_sont_du_stockage": "The two USB-A sockets are for storage, not for an audio input: the page rates them by file system - « USB-A file systems: FAT32, NTFS, EXT2/3/4 » - and never as a transport. No usb input block.",
+  "_ni_natif_ni_DoP": "A DSD ceiling and no transport. Below level 2.",
+  "_une_sortie_casque_sans_champ": "« 1 Headphone output on the front panel (Ø 6,35 mm – 1/4″) », which this schema has no field for."
+}

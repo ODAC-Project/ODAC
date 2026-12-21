@@ -1,0 +1,13 @@
+{
+  "id": "atoll/cd400-evolution",
+  "kind": "dac",
+  "brand": "atoll",
+  "model": "CD400 Evolution",
+  "aliases": [
+    {
+      "text": "CD400 EVO",
+      "relation": "spelling"
+    }
+  ],
+  "_un_lecteur_CD_qui_est_aussi_un_convertisseur": "The maker says so itself: « Thanks to its digital inputs and internal conversion stages, this player also serves as a high-end converter. » Unlike the Evolution players below it in the range, its digital inputs are standard."
+}

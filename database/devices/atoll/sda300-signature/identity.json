@@ -1,0 +1,13 @@
+{
+  "id": "atoll/sda300-signature",
+  "kind": "network_player",
+  "brand": "atoll",
+  "model": "SDA300 Signature",
+  "aliases": [
+    {
+      "text": "SDA300 Sig",
+      "relation": "spelling"
+    }
+  ],
+  "_un_tout_en_un_enregistre_comme_lecteur_reseau": "Heading « Network player / DAC / Amplifier »; the page says it uses « the IN300's amplifier section ». Recorded as a network_player for the same reason as the SDA200 Signature."
+}

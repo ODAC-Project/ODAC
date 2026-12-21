@@ -1,0 +1,12 @@
+{
+  "id": "atoll/st300-signature",
+  "kind": "network_player",
+  "brand": "atoll",
+  "model": "ST300 Signature",
+  "aliases": [
+    {
+      "text": "ST300 Sig",
+      "relation": "spelling"
+    }
+  ]
+}

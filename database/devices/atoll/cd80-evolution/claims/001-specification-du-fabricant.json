@@ -1,0 +1,21 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/cd-players-drive/cd80-evolution/",
+    "title": "Atoll Electronique, own product page for the CD80 Evolution",
+    "quote": "Atoll's own page for the CD80 Evolution, read 2026-12-21, headed « CD player ». The converter: « BURR-BROWN PCM1791A converter: – 24-bit/192 kHz. », with « Converter (D/A) : PCM1791A » in the technical data. The same part as the CD50 Evolution, on a player with ten regulated supplies instead of eight. Under « Connectivity » the standard sockets are outputs only - a line RCA pair, « 1 Coaxial digital output (to a converter D/A). » and « 1 Optical digital output (to a converter D/A). » - and the digital INPUTS appear under a separate heading, « Optional Digital Board »: « 1 USB input (type B). », « 1 Digital input (Coaxial). », « 1 Digital input (Optical). ». The mechanism is « Original TEAC central CD mechanics (latest generation) » and the player is « Pure audio CD player compatible with CD, CD-R, CD-RW, MP3, and WMA-AAC ».",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "ti_burr_brown",
+    "chip": "« BURR-BROWN PCM1791A converter: – 24-bit/192 kHz. », with « Converter (D/A) : PCM1791A » in the technical data. The same part as the CD50 Evolution, on a player with ten regulated supplies instead of eight.",
+    "bits": 24,
+    "_pourquoi_pas_de_pcm_max_hz": "The « 24-bit/192 kHz » on the chip row describes the converter. As standard this player accepts no digital stream at all, so a device-level `pcm_max_hz` would assert a ceiling for an input it does not have. `bits` is written because it is a property of the conversion stage, which exists whether or not the option board is fitted.",
+    "_pas_de_DSD": "Not a word about DSD anywhere on the page. `dsd_max` absent."
+  },
+  "_aucune_entree_de_serie": "NO INPUT BLOCK, AND THIS IS THE DECIDING FACT ABOUT THE DEVICE. As standard this player has no digital input at all: its Connectivity lists outputs, and the coaxial, optical and USB inputs sit under « Optional Digital Board ». Writing a 192 kHz ceiling here would tell a consumer it can be fed at 192 kHz, which is true only of a unit whose owner bought the board. The figures for that board are on the option page and are recorded as a doubt on atoll/cd50-evolution, because the maker's own pages contradict each other about it.",
+  "_pourquoi_un_dac": "Recorded as a `dac` because it embeds one as standard - the brief that produced this batch asked for CD players only where they do, and says to state it. What it converts as standard is its own disc, at 16 bits and 44.1 kHz; the « 24-bit/192 kHz » beside the chip describes the converter, not what the player accepts from outside."
+}
