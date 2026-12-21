@@ -128,7 +128,7 @@ database — not only Tune.
 
 ## Where it stands
 
-428 devices — 346 converters and 82 network players — 327 brands,
+428 devices — 346 converters and 82 network players — 328 brands,
 9 chip families, 14 interfaces, 457 claims, 15 open doubts and 3 resolved. Every device record
 carries a `kind`, so a network player enters without reopening a converter.
 105 records are complete on what the device accepts;
