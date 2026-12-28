@@ -1,0 +1,13 @@
+{
+    "_about": "A proposal sent from odac.tune.audio. Not a record: a curator turns it into a claim under database/ and deletes this file.",
+    "proposal": 5,
+    "kind": "new_device",
+    "device_name": "LINN Klimax DS / DSM",
+    "source": {
+        "url": "https://www.linn.co.uk/network-music-players/klimax-dsm"
+    },
+    "message": "• Conversion & alimentation : DAC propriétaire Organik (FPGA et étage discret) et alimentation Utopik, dans un châssis en aluminium usiné de 16,4 kg (350 × 126 × 350 mm), finitions noire ou argent.\n• Formats & streaming : jusqu’à 24 bits / 384 kHz et DSD 64/128/256 ; intégration Qobuz, Tidal, Roon Ready, AirPlay 2, Spotify Connect, etc.\n• Connectique : Ethernet RJ45 et optique (SFP), Wi-Fi, Bluetooth, USB, Toslink, S/PDIF, entrées/sorties XLR et RCA, double Exakt Link ; version AV avec HDMI 2.0 (4K/60 Hz, HDR) et eARC.\n• Intégration pièce : optimisation acoustique Space Optimisation (configuration via spécialiste Linn).",
+    "submitted_by": "anonymous",
+    "submitted_on": "2026-12-28",
+    "licence": "CC-BY-SA-4.0 for the facts, accepted on the form on 2026-12-28; quoted source text stays with its authors."
+}
