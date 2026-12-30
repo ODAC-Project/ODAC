@@ -1,0 +1,13 @@
+{
+  "id": "atoll/md100-evolution",
+  "kind": "dac",
+  "brand": "atoll",
+  "model": "MD100 Evolution",
+  "aliases": [
+    {
+      "text": "MD100 EVO",
+      "relation": "spelling"
+    }
+  ],
+  "_un_lecteur_CD_sans_aucune_entree": "A CD player with a converter and no digital input of any kind, not even optional. It converts its own disc and nothing else, which is why its record carries a chip and no ceiling."
+}

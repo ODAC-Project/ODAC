@@ -49,7 +49,7 @@ converter as though they were one device — they share a USB identity, which is
 why they were listed together at all.
 
 There is no range level between brand and model, and that is measured rather than
-forgotten: of the 428 records, one brand has two or more models on the same
+forgotten: of the 446 records, one brand has two or more models on the same
 silicon, and its maker does not name them as a range. A level with no occupant is
 a mechanism that cannot be wrong because nothing exercises it. The rule for
 creating one — same silicon **and** the maker names the grouping — is decided and
@@ -109,10 +109,15 @@ The registry also carries what is **not** used:
 - `deprecated: true` — the field exists in the data and should go.
 
 That is the difference between *not yet filled in* and *nobody remembers it
-exists*. **25 fields registered today: 17 in use, 7 planned, 0 deprecated — and one in no
-bucket at all.** `device_correction_profile` carries no record and is not marked
-planned, so the three counts did not add up to the total, and said 23 for 22. The
-registry is meant to expose exactly that; the sentence describing it was hiding it.
+exists*. **29 fields registered today: 24 in use, 5 planned, 0 deprecated.** The three
+buckets now account for the total, which is the whole job of the line: it once read
+23 registered, 17 in use, 5 planned, 0 deprecated, and 17 + 5 + 0 is 22. The field it
+dropped was `device_correction_profile`, carried by no record and not marked planned
+either — the one the registry exists to surface. It was marked planned on 2026-11-25
+and the counts have added up since. Re-measured 2026-12-21, when the line still said
+25 / 17 / 7 against a registry of 29 / 24 / 5: `tools/verifier.py` prints these four
+numbers on every run and nothing compares them to this sentence, so it is the figure
+in this file most likely to be stale when you read it. Count it from the registry.
 
 ## What a record must carry: four levels
 
@@ -213,11 +218,17 @@ fact came through — the device probed, the maker in writing, a listener, an ag
 and no record carries it. Today a claim says *who submitted* and *what the source
 is*, which is close but not the same question.
 
-**Four fields are now asserted per input**, and three of them arrived together on
-2026-11-24 with the first record of the population pass. `inputs.pcm_max_hz` is on
-65 records; `inputs.bits` on 4, `inputs.native_dsd_possible` on 3 and
-`inputs.dop_possible` on 2 — all on one device, because one maker's specification
-table distinguished its inputs and nothing had ever asked the question before.
+**Six fields are now asserted per input**, and three of them arrived together on
+2026-11-24 with the first record of the population pass. Counted by RECORD on
+2026-12-21: `inputs.pcm_max_hz` is on 337, `inputs.bits` on 298, `inputs.dsd_max` on
+215, `inputs.dop_possible` on 120, `inputs.native_dsd_possible` on 106 and
+`inputs.dop_max` on 81. The sentence this replaces read 65, 4, 3 and 2 — figures from
+the day the first of them was written, when all four sat on one device because one
+maker's specification table distinguished its inputs and nothing had ever asked the
+question before. They were four weeks and 250 records out of date, in a paragraph
+headed *what is knowingly missing*, and no guard looks here: the one in
+`tools/verifier.py` checks the device, claim, brand, family, interface, doubt and
+completeness counts, and none of these. Count them from the claim files.
 The depth steps above a rate and the channel count are still registered as planned
 and carried by nobody, and `inputs.dsd_reconverted_to_pcm` joined them on
 2026-11-24.
@@ -254,12 +265,18 @@ answer for eight channels is the error already paid when `dsd_direct` and
 `dsd_reconverted_to_pcm` were one field — two questions that look like one, about
 two different objects. It is registered as planned and deliberately left out of
 level 2's criterion, which names `inputs` as a whole: no decision served here
-needs the count, and the 17 of 25 complete at level 2 did not move because of it.
+needs the count, and the 17 of 25 complete at level 2 on the day it was registered
+did not move because of it.
 
 **Level 3 is empty: no record is complete on what the device does inside.**
-Seven know the real ladder depth, one an internal bypass rate, sixteen the
-PCM/DSD level offset. That is the gap this database exists to close, and no
-amount of scraping closes it.
+Counted by record on 2026-12-21: 303 state a word length, 27 whether the DSD path is
+direct, 26 an analogue filter, 7 whether DSD is re-converted to PCM, 4 a PCM/DSD
+level offset and 1 an internal bypass rate. The sentence this replaces said 7 ladder
+depths and 16 level offsets, and the level offset had gone DOWN rather than up —
+a figure can be stale in the flattering direction too. That is the gap this database
+exists to close, and no amount of scraping closes it: the word length is the one of
+the six a maker routinely prints, and the two that decide whether to send DSD at all
+are on 27 and 7 records out of 446.
 
 **No record is at level 4.** That needs an instrument.
 

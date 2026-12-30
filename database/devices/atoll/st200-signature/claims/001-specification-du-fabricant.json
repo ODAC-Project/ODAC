@@ -1,0 +1,24 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/streamers/st200-signature/",
+    "title": "Atoll Electronique, own product page for the ST200 Signature",
+    "quote": "Atoll's own page for the ST200 Signature, read 2026-12-21; the maker's own heading for it is « Streamer / DAC ». The converter: « BURR-BROWN PCM1792A converter: – Dynamic: 129 dB. – Signal/Noise ratio: 129 dB. », and the technical data carries « Digital/analogue converter : BURR-BRONW PCM1792A 24 bits/192 kHz » (the misspelling is the maker's). Resolutions: « Accepted resolutions: PCM up to 24 bits/192 kHz and DSD64 and DSD128. », repeated under « Supported file types » as « Supported resolutions: PCM up to 24-bit/192 kHz, DSD64, and DSD128. ». Audio inputs: « 2 Stereo line inputs. », « 4 Digital inputs: 2 Coaxial, 2 Optical Toslink. », « 1 Bluetooth®. », « 2 USB-A inputs (1 front, 1 rear). », none of them carrying a rate; « 1 RJ45 input (network). » and « 1 WIFI antenna (802.11b/g/n). » under Various. Outputs: « 1 Stereo line output. » and « 2 Digital outputs: 1 Coaxial, 1 Optical Toslink. ». Volume is analogue and removable: « Analogue volume management (switched resistors) that can be bypassed. » The network side, stated identically across this maker's five network players: « Playback of audio files present on the network (DLNA and UPnP compatible) », wired RJ45 or Wi-Fi; « AirPlay 2 is available on ATOLL network players: MS120, ST200 Sig, ST300 Sig, SDA200 Sig and SDA300 Sig »; the « Connect system » for « Spotify, Tidal, and Qobuz »; direct access from the ATOLL Signature 2 app to « Qobuz, Tidal, Deezer, Amazon Music, and HighResAudio »; internet radio through « The Airable system »; and « compatible with JPlay, Roon and Audirvāna audio playback software ». Files played: « MQA, DSF, LPCM, FLAC, ALAC, AIFF, WMA, OGG, WAV, AAC, MP3. »",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "ti_burr_brown",
+    "chip": "« BURR-BROWN PCM1792A converter » in the features list; the technical data row reads « Digital/analogue converter : BURR-BRONW PCM1792A 24 bits/192 kHz », with the maker's own misspelling of Burr-Brown. One part.",
+    "bits": 24,
+    "pcm_max_hz": 192000,
+    "dsd_max": "DSD128",
+    "_d_ou_viennent_les_24_bits": "From the converter row itself, « PCM1792A 24 bits/192 kHz », and from « PCM up to 24 bits/192 kHz » in the features list. Stated by the maker, not inferred from the part number."
+  },
+  "_le_reseau_et_ce_que_le_schema_ne_sait_pas_porter": "The page names UPnP/DLNA, AirPlay 2, the Spotify/Tidal/Qobuz « Connect » systems, Airable radio, MQA among the files played, and compatibility with Roon, JPlay and Audirvāna. ONLY ONE OF THOSE HAS A PLACE IN THIS SCHEMA - net_dlna and net_airplay are interfaces - and no rate is stated for either, so no input block is written for them. There is no interface for Roon, none for the « Connect » systems, and no field anywhere for MQA. AND « compatible with Roon » IS NOT « Roon Ready »: the certification decides whether a core streams to the device directly or reaches it over AirPlay, and this sentence does not say which. Nothing is asserted.",
+  "_les_USB_A_sont_du_stockage": "The two USB-A sockets are for storage, not for an audio input: the page rates them by file system - « USB-A file systems: FAT32, NTFS, EXT2/3/4 » - and never as a transport. No usb input block.",
+  "_une_resolution_de_lecture_n_est_pas_un_plafond_d_entree": "« Accepted resolutions: PCM up to 24 bits/192 kHz and DSD64 and DSD128 » sits in the features list and again under « Supported file types », describing what the player PLAYS. It is written at device level, where it belongs, and NOT spread onto the coaxial and optical sockets, which the page lists without a figure. Same discipline as bluesound/node-icon.",
+  "_ni_natif_ni_DoP": "« DSD64 and DSD128 » is a ceiling; the transport is never named. `native_dsd` and `dop` absent, so the record stays below level 2."
+}

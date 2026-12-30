@@ -1,0 +1,30 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/options/option-boards/",
+    "title": "Atoll Electronique, own page for its option boards",
+    "quote": "Atoll's own option-boards page, read 2026-12-21, section « Signature series digital boards for IN & PR ». It introduces them as « Two electronic boards with digital inputs are available on the Signature & Evolution series integrated and preamps », and says of fitting them: « Even if these boards can be installed by the user at any time, it is preferable to install them at the time of purchase by your authorized dealer. » For the DA100: « Available for models IN50 Sig, IN80 Sig, IN100 Sig, IN200 EVO, IN300 EVO, IN400 EVO, PR200 Sig, PR300 EVO, PR400 Sig. », « AKM-AK4493SEQ audio converter: – Dynamic: 120 dB. – Signal/noise ratio: 120 dB. », « 2 Coaxial inputs (24 bits/192 kHz). », « 2 Optical inputs (24 bits/192 kHz). », and a footnote « (*) IN200 Sig from number 617659, PR300 Sig from number 626210. ». The board is captioned « OPTIONAL S/PDIF BOARD » and has its own manual. It carries no USB input and no Bluetooth: those are the DA200's.",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "akm",
+    "chip": "« AKM-AK4493SEQ audio converter », the maker's own spelling. One part, named with its dynamic and signal-to-noise figures and nothing else.",
+    "pcm_max_hz": 192000,
+    "_aucune_profondeur_de_convertisseur": "24 bits is given on each input row and never on the converter row, so it is written per input and `bits` is left absent.",
+    "_pas_de_DSD": "An S/PDIF-only board; DSD is never mentioned for it. `dsd_max` absent."
+  },
+  "inputs": {
+    "spdif_coax": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    },
+    "spdif_optical": {
+      "pcm_max_hz": 192000,
+      "bits": 24
+    }
+  },
+  "_ce_que_la_carte_ne_dit_pas_de_son_hote": "The list of hosts is a compatibility list, not a statement about any of them. No claim is written on any IN or PR record - there are none - and fitting the board is what gives those amplifiers a converter at all."
+}

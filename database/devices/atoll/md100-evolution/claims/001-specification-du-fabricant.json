@@ -1,0 +1,20 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/cd-players-drive/md100-evolution/",
+    "title": "Atoll Electronique, own product page for the MD100 Evolution",
+    "quote": "Atoll's own page for the MD100 Evolution, read 2026-12-21. The converter: « BURR-BROWN PCM5122 converter: – 24 bits/192 kHz. – Dynamic: 112 dB. – Signal/Noise ratio: 112 dB. », with « D/A converter : PCM5122 » in the technical data. Connectivity is three lines and they are all outputs: « 1 Left (L) and right (R) analogue stereo outputs (RCA). », « 1 Coaxial digital output. », « 1 Optical digital output. » - no input, optional or otherwise. The mechanism is « Original TEAC central CD mechanism (latest generation) » and the player is « Pure audio CD player compatible: CD, CD-R, CD-RW, MP3, WMA-AAC ». The page's own heading reads « Mini power amplifier », which its body contradicts throughout: it is the CD player of the Mini line, « the ideal complement to our “Mini-system” elements for playing your CDs ».",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "ti_burr_brown",
+    "chip": "« BURR-BROWN PCM5122 converter », confirmed in the technical data as « D/A converter : PCM5122 ». A part with an integrated output stage, the same family as the PCM5102 in the HD100 and HD120.",
+    "bits": 24,
+    "_aucun_plafond_possible": "There is no digital input on this device, so there is no rate at which anything can be sent to it. The « 24 bits/192 kHz » on the chip row is the converter's specification and is recorded as `bits` only."
+  },
+  "_un_intitule_de_page_faux": "The page is headed « Mini power amplifier ». It is a CD player: the body, the connectivity, the mechanism and the remote-control paragraph all say so. The maker's own error, recorded because a reader checking this record against the page will hit it first.",
+  "_pourquoi_un_dac": "Recorded as a `dac` because it embeds a converter as standard, which is what the brief asked to be stated explicitly. A consumer can send it nothing; the value of the record is the chip and the depth, which is level-3 territory."
+}

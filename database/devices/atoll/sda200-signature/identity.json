@@ -1,0 +1,13 @@
+{
+  "id": "atoll/sda200-signature",
+  "kind": "network_player",
+  "brand": "atoll",
+  "model": "SDA200 Signature",
+  "aliases": [
+    {
+      "text": "SDA200 Sig",
+      "relation": "spelling"
+    }
+  ],
+  "_un_tout_en_un_enregistre_comme_lecteur_reseau": "The maker's own heading is « Network player / DAC / Amplifier » and the page says it « incorporates a high-performance converter and the amplifier section found in the IN200 ». This schema's `kind` has two values; the device is recorded as a network_player because the network side is what identifies it on a network and what a consumer resolves. Its power stage is outside what this catalogue describes."
+}

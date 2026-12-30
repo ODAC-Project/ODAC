@@ -1,0 +1,12 @@
+{
+  "id": "atoll/dac100-signature",
+  "kind": "dac",
+  "brand": "atoll",
+  "model": "DAC100 Signature",
+  "aliases": [
+    {
+      "text": "DAC100 Sig",
+      "relation": "spelling"
+    }
+  ]
+}

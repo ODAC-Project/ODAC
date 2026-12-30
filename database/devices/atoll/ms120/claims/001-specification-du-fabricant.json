@@ -1,0 +1,25 @@
+{
+  "source": {
+    "kind": "datasheet",
+    "url": "https://www.atoll-electronique.com/en/products/streamers/ms120/",
+    "title": "Atoll Electronique, own product page for the MS120",
+    "quote": "Atoll's own page for the MS120, read 2026-12-21, headed « Streamer / DAC » and described by the maker as its « mini network player ». The converter: « BURR-BROWN PCM1796 converter: – Dynamic: 123 dB. – Signal/Noise ratio: 123 dB. », and the technical data row carries the whole specification in one line: « Digital/analogue converter : BURR-BROWN PCM1796 24 bits/192 kHz – DSD128 ». The features list agrees: « Accepted resolutions: PCM up to 24 bits/192 kHz and DSD64 and DSD128. ». Audio inputs: « 2 Stereo line inputs. », « 4 Digital inputs: 2 Coaxial, 2 Optical. », « 1 Bluetooth® 4,2 input. », « 2 USB-A inputs (1 front, 1 rear). », no rate on any; « 1 RJ45 input (network). », « 1 WIFI antenna (802.11b/g/n). ». Outputs: « 1 Stereo line output. », « 2 Digital outputs: 1 Coaxial, 1 Optical Toslink. ». Volume: « Analogue volume management (switched resistors) that can be bypassed. » The network side, stated identically across this maker's five network players: « Playback of audio files present on the network (DLNA and UPnP compatible) », wired RJ45 or Wi-Fi; « AirPlay 2 is available on ATOLL network players: MS120, ST200 Sig, ST300 Sig, SDA200 Sig and SDA300 Sig »; the « Connect system » for « Spotify, Tidal, and Qobuz »; direct access from the ATOLL Signature 2 app to « Qobuz, Tidal, Deezer, Amazon Music, and HighResAudio »; internet radio through « The Airable system »; and « compatible with JPlay, Roon and Audirvāna audio playback software ». Files played: « MQA, DSF, LPCM, FLAC, ALAC, AIFF, WMA, OGG, WAV, AAC, MP3. »",
+    "read_on": "2026-12-21"
+  },
+  "source_names_subject": true,
+  "submitted_by": "curator",
+  "submitted_on": "2026-12-21",
+  "facts": {
+    "family": "ti_burr_brown",
+    "chip": "« BURR-BROWN PCM1796 converter », repeated in the technical data as « BURR-BROWN PCM1796 24 bits/192 kHz – DSD128 ». One part - the same converter as the DAC100 Signature and the CD100 Evolution.",
+    "bits": 24,
+    "pcm_max_hz": 192000,
+    "dsd_max": "DSD128",
+    "_la_seule_ligne_qui_dit_tout": "This is the one page in the harvest where the converter row itself carries depth, rate AND DSD ceiling together: « BURR-BROWN PCM1796 24 bits/192 kHz – DSD128 ». The three facts come from that row and are confirmed by the features list."
+  },
+  "_le_reseau_et_ce_que_le_schema_ne_sait_pas_porter": "The page names UPnP/DLNA, AirPlay 2, the Spotify/Tidal/Qobuz « Connect » systems, Airable radio, MQA among the files played, and compatibility with Roon, JPlay and Audirvāna. ONLY ONE OF THOSE HAS A PLACE IN THIS SCHEMA - net_dlna and net_airplay are interfaces - and no rate is stated for either, so no input block is written for them. There is no interface for Roon, none for the « Connect » systems, and no field anywhere for MQA. AND « compatible with Roon » IS NOT « Roon Ready »: the certification decides whether a core streams to the device directly or reaches it over AirPlay, and this sentence does not say which. Nothing is asserted.",
+  "_les_USB_A_sont_du_stockage": "The two USB-A sockets are for storage, not for an audio input: the page rates them by file system - « USB-A file systems: FAT32, NTFS, EXT2/3/4 » - and never as a transport. No usb input block.",
+  "_une_resolution_de_lecture_n_est_pas_un_plafond_d_entree": "« Accepted resolutions: PCM up to 24 bits/192 kHz and DSD64 and DSD128 » sits in the features list and again under « Supported file types », describing what the player PLAYS. It is written at device level, where it belongs, and NOT spread onto the coaxial and optical sockets, which the page lists without a figure. Same discipline as bluesound/node-icon.",
+  "_le_Bluetooth_a_une_version_et_rien_d_autre": "« 1 Bluetooth® 4,2 input » is the only Bluetooth line in the whole harvest carrying a version, and it still carries no codec and no rate. No input block.",
+  "_ni_natif_ni_DoP": "DSD128 is a ceiling; the transport is not named. Below level 2."
+}
